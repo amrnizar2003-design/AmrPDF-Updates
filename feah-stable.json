@@ -1,8 +1,8 @@
 {
-  "version": "0.3.20",
-  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.20/FEAH.PDF-Update-v0.3.20.zip",
-  "sha256": "f235f0f9bb0ebbd6a77c5601074ac5b1b2afa3eb8e46331c3b535598751b43a8",
-  "sizeBytes": 21376090,
+  "version": "0.3.21",
+  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.21/FEAH.PDF-Update-v0.3.21.zip",
+  "sha256": "02bf3cba1f8736ec72c2eb5beb142c4d166d8eb50f517afa83302f798cf2054c",
+  "sizeBytes": 21377751,
   "mandatory": false,
   "notesAr": "أداة ضغط PDF حسب الحجم بجانب أداة الضغط القوي، مع عرض الحجم الفعلي قبل الحفظ."
 }
