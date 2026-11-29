@@ -1,8 +1,8 @@
 {
-  "version": "0.3.18",
-  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.18/FEAH.PDF-Update-v0.3.18.zip",
-  "sha256": "62bb88abdb1ac4a50e091509a5ec3dceeaf19afb4f13c71151b101224ba803f6",
-  "sizeBytes": 21368754,
+  "version": "0.3.19",
+  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.19/FEAH.PDF-Update-v0.3.19.zip",
+  "sha256": "0dc276d08135a4ffece98cdaff674929236128a3dcde42d0c45be42cdc63f3c3",
+  "sizeBytes": 21375943,
   "mandatory": false,
-  "notesAr": "تبقى دائرة الأدوات ظاهرة أثناء سحب الملف وتُغلق عند الإفلات أو الإلغاء."
+  "notesAr": "أداة ضغط PDF حسب الحجم بجانب أداة الضغط القوي، مع عرض الحجم الفعلي قبل الحفظ."
 }
