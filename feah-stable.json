@@ -1,8 +1,8 @@
 {
-  "version": "0.3.17",
-  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.17/FEAH.PDF-Update-v0.3.17.zip",
-  "sha256": "aef33a24c9584ea38ae3a1215f2e595d44274c02b400c0eb477ecfdd46512725",
-  "sizeBytes": 21328518,
+  "version": "0.3.18",
+  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.18/FEAH.PDF-Update-v0.3.18.zip",
+  "sha256": "62bb88abdb1ac4a50e091509a5ec3dceeaf19afb4f13c71151b101224ba803f6",
+  "sizeBytes": 21368754,
   "mandatory": false,
-  "notesAr": "إصلاح فتح ترتيب الصفحات وثبات دائرة الأدوات، مع جميع إصلاحات التدوير والتباين وتحويل PDF إلى Word."
+  "notesAr": "تبقى دائرة الأدوات ظاهرة أثناء سحب الملف وتُغلق عند الإفلات أو الإلغاء."
 }
