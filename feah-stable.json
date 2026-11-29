@@ -1,8 +1,8 @@
 {
-  "version": "0.3.16",
-  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.16/FEAH.PDF-Update-v0.3.16.zip",
-  "sha256": "4358bc18be7a774352883ea931667b940e7148c8d3020332d62ff18502a172b0",
-  "sizeBytes": 21328092,
+  "version": "0.3.17",
+  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.17/FEAH.PDF-Update-v0.3.17.zip",
+  "sha256": "aef33a24c9584ea38ae3a1215f2e595d44274c02b400c0eb477ecfdd46512725",
+  "sizeBytes": 21328518,
   "mandatory": false,
-  "notesAr": "إضافة تدوير يمين ويسار لكل صفحة داخل ترتيب الصفحات مع التحديد المتعدد، وإصلاح تباين النصوص وتحويل PDF إلى Word."
+  "notesAr": "إصلاح فتح ترتيب الصفحات وثبات دائرة الأدوات، مع جميع إصلاحات التدوير والتباين وتحويل PDF إلى Word."
 }
