@@ -1,8 +1,8 @@
 {
-  "version": "0.3.22",
-  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.22/FEAH.PDF-Update-v0.3.22.zip",
-  "sha256": "cbc76b9243115e52c0c11306073bed9700d8f03eda48249fc802fa2d66cf1293",
-  "sizeBytes": 21378111,
+  "version": "0.3.23",
+  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.23/FEAH.PDF-Update-v0.3.23.zip",
+  "sha256": "101f1220b3e554e86615b7c6642aa67935b7c94c67b8244dbb7bbbf7ce0f0659",
+  "sizeBytes": 21378413,
   "mandatory": false,
-  "notesAr": "تحديث تصحيح لغة الكتابة إلى Ctrl+Q. يعمل الاختصار بعد تفعيل الميزة، حتى عند إغلاق نافذة التطبيق الرئيسية."
+  "notesAr": "ضغط حسب الحجم يجرّب الضغط الأقوى عند الحاجة ولا يحفظ ناتجًا يتجاوز الحد المحدد."
 }
