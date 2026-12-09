@@ -1,8 +1,8 @@
 {
-  "version": "0.3.24",
-  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.24/FEAH.PDF-Update-v0.3.24.zip",
-  "sha256": "8026cf1dc15bb17fb86b01e9fbcaa8892ed4cabe8b85b11a5d84a232f24228dc",
-  "sizeBytes": 21378597,
+  "version": "0.3.25",
+  "packageUrl": "https://github.com/amrnizar2003-design/AmrPDF-Updates/releases/download/feah-v0.3.25/FEAH.PDF-Update-v0.3.25.zip",
+  "sha256": "b9a6eb78e7ca53976d480c4ef9639204cf1fd543170ae394017c87e04f7a8be4",
+  "sizeBytes": 21379362,
   "mandatory": false,
-  "notesAr": "فتح نافذة الضغط في المقدمة، وضغط أقوى يحافظ على النص، مع إبقاء تحويل الصفحات إلى صور خيارًا يدويًا."
+  "notesAr": "ضغط PDF بثلاثة مستويات مع اختيار جودة الصور وإظهار حجم الناتج قبل الحفظ."
 }
